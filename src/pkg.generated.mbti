@@ -2,9 +2,9 @@
 package "justjavac/num_cpus"
 
 // Values
-pub fn get() -> Int
+pub fn get() -> Int32
 
-pub fn get_physical() -> Int
+pub fn get_physical() -> Int32
 
 // Errors
 
